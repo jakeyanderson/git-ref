@@ -2,6 +2,31 @@
 
 With some summarization and integrtation assistance from Github Copilot and Google Gemini, I'm using this repository to organize my notes/knowledge into a structured document to define a generalzied SOP that defines the Git methods I use (primarily [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/)). This SOP defines branch types and naming, PR and review rules, release and hotfix steps, tagging, conflict resolution, and cleanup. Use the sections/links/pages below for actionable commands and policies. If you find this repo useful and/or have additional contributions/revisions, fork it, and make a PR. I'd be happy to pull your ideas and knowledge into the repo and cite you as a contributor. 
 
+### Table of Contents
+
+- [`git-ref`: Yet Another Git Reference](#git-ref-yet-another-git-reference)
+    - [Table of Contents](#table-of-contents)
+  - [Generalized `GitFlow` Standardized Operating Procedure](#generalized-gitflow-standardized-operating-procedure)
+    - [Purpose](#purpose)
+    - [Scope](#scope)
+    - [Roles \& Responsibilities](#roles--responsibilities)
+    - [Branching model (high level)](#branching-model-high-level)
+    - [Naming conventions](#naming-conventions)
+    - [Preconditions](#preconditions)
+    - [Procedures](#procedures)
+      - [Feature work](#feature-work)
+      - [Release process](#release-process)
+      - [Hotfixes (urgent production fixes)](#hotfixes-urgent-production-fixes)
+    - [PR / Review policy](#pr--review-policy)
+    - [Merge and tagging rules](#merge-and-tagging-rules)
+      - [Date-based version naming](#date-based-version-naming)
+    - [Conflict resolution](#conflict-resolution)
+    - [Cleanup](#cleanup)
+    - [Exceptions and emergency processes](#exceptions-and-emergency-processes)
+    - [Enforcement \& Automation](#enforcement--automation)
+    - [References](#references)
+  - [Additional Reference Documents](#additional-reference-documents)
+
 ## Generalized `GitFlow` Standardized Operating Procedure
 
 ### Purpose
@@ -10,7 +35,7 @@ With some summarization and integrtation assistance from Github Copilot and Goog
 
 ### Scope
 
-Applies to all repositories that adopt the GitFlow workflow in this organization. It covers branch naming, creation, merging, tagging, hotfixes, and cleanup.
+Applies to all repositories that adopt the GitFlow workflow in this organization. It covers branch naming, creation, merging, tagging, hotfixes, and cleanup. This reference also focuses on command line-based functionality. 
 
 ### Roles & Responsibilities
 
@@ -354,3 +379,17 @@ Best practices
 ---
 
 This SOP converts the GitFlow explanation into an actionable process. If you want, I can add a one-page quick reference (cheat sheet) with the most-used commands for feature, release, and hotfix workflows and a short diagram. Would you like that added to `gitflow.md` or a separate `gitflow_cheatsheet.md`?
+
+---
+
+## Additional Reference Documents
+
+Find more detailed guides and quick references in the `docs/` folder:
+
+- [Quick References](docs/quick_references.md)
+- [Git Merge](docs/git_merge.md)
+- [Git Housekeeping](docs/git_housekeeping.md)
+- [Git Reset](docs/git_reset.md)
+- [Git Stash](docs/git_stash.md)
+- [Git Cherry-pick](docs/git_cherry-pick.md)
+
